@@ -1,0 +1,24 @@
+{
+ "n_controle": 6745,
+ "n_tratamento": 6745,
+ "p_srm": 1.0,
+ "equilibrio": [
+  {
+   "variavel": "valor_historico",
+   "media_controle": 4163.17409340252,
+   "media_tratamento": 4196.755570051891,
+   "dif_padronizada": 0.008635561340294935
+  },
+  {
+   "variavel": "recencia_dias",
+   "media_controle": 934.6042994810971,
+   "media_tratamento": 929.1323943661972,
+   "dif_padronizada": -0.016801851447516076
+  }
+ ],
+ "srm_ruim": {
+  "n_controle": 6745,
+  "n_tratamento": 6334,
+  "p": 0.0003258833192999127
+ }
+}
