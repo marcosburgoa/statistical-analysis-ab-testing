@@ -1,0 +1,48 @@
+{
+ "n_controle": 6745,
+ "n_tratamento": 6745,
+ "taxa_controle": 0.04240177909562639,
+ "taxa_tratamento": 0.047739065974796144,
+ "reativados_controle": 286,
+ "reativados_tratamento": 322,
+ "diferenca": 0.0053372868791697545,
+ "diferenca_relativa": 0.12587412587412586,
+ "ic_newcombe": [
+  -0.0016728297456272282,
+  0.01236368993222704
+ ],
+ "ic_wald": [
+  -0.00166383543280634,
+  0.012338409191145849
+ ],
+ "z": 1.4940496790299203,
+ "p": 0.1351626350348956,
+ "h_cohen": 0.025737956571738274,
+ "receita_controle": 9.14250852483321,
+ "receita_tratamento": 10.572203113417348,
+ "receita_dif": 1.4296945885841392,
+ "receita_ic": [
+  -0.44276354793993367,
+  3.302152725108212
+ ],
+ "receita_p_welch": 0.13450948655210848,
+ "receita_p_mannwhitney": 0.13172971925421176,
+ "cancel_controle": 0.008747220163083765,
+ "cancel_tratamento": 0.013639733135656041,
+ "cancel_dif": 0.004892512972572276,
+ "cancel_ic": [
+  0.0013407102546927761,
+  0.008524391525699579
+ ],
+ "cancel_p": 0.006920218099855486,
+ "primaria_ok": false,
+ "protecao_ok": true,
+ "decisao": "Inconclusivo: ampliar o teste",
+ "clientes_restantes": 12172,
+ "receita_incremental": 17402.242532246142,
+ "receita_incremental_ic": [
+  -5389.317905524873,
+  40193.80297001716
+ ],
+ "alfa": 0.05
+}

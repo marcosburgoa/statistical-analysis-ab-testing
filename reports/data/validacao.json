@@ -1,0 +1,42 @@
+{
+ "repeticoes": 2000,
+ "aa_falso_positivo": 0.041,
+ "aa_p_hist": [
+  82,
+  89,
+  105,
+  103,
+  104,
+  106,
+  102,
+  99,
+  96,
+  81,
+  118,
+  90,
+  95,
+  116,
+  87,
+  144,
+  79,
+  126,
+  75,
+  103
+ ],
+ "poder_empirico": 0.8005,
+ "poder_teorico": 0.8000038919663149,
+ "olhadas": 10,
+ "fpr_olhando_fim": 0.0525,
+ "fpr_espiando": 0.1815,
+ "sementes": 200,
+ "decisoes": {
+  "Lançar": 146,
+  "Inconclusivo: ampliar o teste": 28,
+  "Não lançar como está (cancelamentos acima do limite)": 23,
+  "Não lançar (efeito menor que o mínimo relevante)": 3
+ },
+ "cobertura_ic": 0.945,
+ "dif_media_pp": 1.0446997776130467,
+ "dif_min_pp": 0.2075611564121567,
+ "dif_max_pp": 1.9421793921423278
+}
