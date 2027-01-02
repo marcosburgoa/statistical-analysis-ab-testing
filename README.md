@@ -28,6 +28,8 @@ Como planejar, executar e analisar um **teste A/B** para decidir com rigor estat
 | Diferença | +0,53 p.p. (faixa de 95%: −0,17 a +1,24) | |
 | Cancelamento de inscrição | 0,87% | 1,36% (+0,49 p.p., limite de 0,5) |
 
+Como ler: p.p. = pontos percentuais. A "faixa de 95%" mostra onde a diferença verdadeira provavelmente está; se ela inclui 0, os dados não separam a campanha do acaso. Termos explicados em [`docs/GLOSSARIO.md`](docs/GLOSSARIO.md).
+
 **Decisão pela regra pré-definida: inconclusivo, ampliar o teste.** A faixa provável inclui zero e também o efeito mínimo de +1 ponto, então os dados não decidem. Esse desfecho é esperado em parte das vezes: repetindo o teste 200 vezes, a regra leva a "lançar" em 73% delas, e a 27% restantes é o preço de um poder de 80% com amostra fixa. O resultado desta semente foi mantido como saiu, sem escolher uma semente mais favorável.
 
 Validação do método (2.000 repetições): falso positivo em testes A/A de 4,1% (esperado 5%), poder empírico de 80,1% (esperado 80%), intervalos de confiança que acertam o efeito verdadeiro em 94,5% das vezes e falso positivo de 18,2% quando se espia o resultado 10 vezes.
@@ -58,6 +60,16 @@ main.py
 ## Desenvolvimento orientado a especificação
 
 Os requisitos, o design e as tarefas em `docs/specs/` foram escritos e aprovados antes do código; as decisões tomadas durante a execução estão em `docs/specs/decisoes.md`.
+
+## Para fixar
+
+- Cinco lições do projeto: [`docs/APRENDIZADOS.md`](docs/APRENDIZADOS.md).
+- Testes para ler como exemplo (os nomes são frases): `tests/test_estatistica.py::test_tamanho_amostra_bate_com_statsmodels` e `tests/test_estatistica.py::test_aa_falso_positivo_perto_de_5_por_cento`.
+
+## Privacidade
+
+- A base bruta nunca entra no repositório; os dados são gerados por código ou ficam fora do Git.
+- Regra de rotina nos cinco projetos: dados brutos e arquivos tratados nunca vão para o Git (o `.gitignore` é o mesmo em todos), e só tabelas agregadas, sem grupos pequenos, são publicadas.
 
 ## Limitações
 
