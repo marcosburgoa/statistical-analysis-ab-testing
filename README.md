@@ -4,6 +4,14 @@ Como planejar, executar e analisar um **teste A/B** para decidir com rigor estat
 
 > **Dados simulados.** O experimento é hipotético, gerado por código com semente fixa. Os números de cenário (25.662 clientes elegíveis, ticket médio) vêm dos projetos [`retail-sales-eda`](https://github.com/marcosburgoa/retail-sales-eda) e [`customer-analytics-sql`](https://github.com/marcosburgoa/customer-analytics-sql); a taxa base de reativação (4%) e o efeito da campanha (+1 ponto percentual) são **premissas declaradas**, não medidas. Não há dados de clientes reais.
 
+## Por onde começar
+
+1. Leia [`docs/RESUMO.md`](docs/RESUMO.md): meia página com a pergunta, o método e o resultado.
+2. Abra `reports/relatorio.html` no navegador (não abra no editor de texto).
+3. Leia `notebooks/` na ordem 00, 01, 02, 03. Eles são o caminho de aprendizado: mostram o raciocínio passo a passo.
+4. Ficou em dúvida com um termo? Procure em [`docs/GLOSSARIO.md`](docs/GLOSSARIO.md).
+5. Só depois, se quiser ver como foi feito por dentro, abra `src/` e `main.py`.
+
 ## O que o projeto mostra
 
 1. **Plano antes dos dados:** hipóteses, métrica principal, métrica de proteção, tamanho de amostra e regra de decisão (`notebooks/00`).
